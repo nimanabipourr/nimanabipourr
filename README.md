@@ -24,10 +24,6 @@ My approach to engineering combines analytical thinking, creativity, and technol
 
 ---
 
-<a href="https://nimanabipourr.github.io/nimanabipourr/"><img src="./assets/developer-arcade.svg" width="100%" alt="Play Code Runner"/></a>
-
----
-
 <div align="center">
 
 **Intelligence meets engineering.**
