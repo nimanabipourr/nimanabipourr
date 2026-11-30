@@ -1,36 +1,37 @@
 <div align="center">
 
-<img src="./assets/command-center.svg" width="100%" alt="Nima Nabipour — digital identity"/>
+<img src="./assets/editorial-banner.svg" width="100%" alt="Software and Intelligence — Developer Portfolio"/>
 
-# NN.OS
-`PERSONAL DEVELOPER INTERFACE`
+# Computer Engineering Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=67E8F9&center=true&vCenter=true&width=560&lines=Initializing+NN.OS...;Python+Developer;Aspiring+AI+Engineer;Learn.+Build.+Evolve." alt="Animated boot sequence"/>
+**Aspiring AI Engineer & Full-Stack Developer**
 
-<img src="./assets/nn-terminal.svg" width="100%" alt="Developer terminal and learning roadmap"/>
+[Explore repositories](https://github.com/nimanabipourr?tab=repositories)
 
 </div>
 
-### 01 / Developer identity
+## About
 
-I am a Python developer exploring artificial intelligence and software engineering through practical projects.
+I am a computer engineering student interested in building useful software with Python and artificial intelligence. My interests span intelligent systems, backend engineering, and full-stack development.
 
-![Python](https://img.shields.io/badge/PYTHON-171c35?style=for-the-badge&logo=python&logoColor=67e8f9)
+I value readable code, thoughtful engineering, clear documentation, and software that solves meaningful problems.
 
-### 02 / Activity monitor
+## Areas of interest
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nimanabipourr&bg_color=090b17&color=a78bfa&line=67e8f9&point=ffffff&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+| Python | Artificial Intelligence | Software Engineering |
+| :--- | :--- | :--- |
+| Programming & automation | Machine learning & intelligent systems | Backend & full-stack development |
 
-### 03 / Project directory
+## Open source
 
-[Explore my public repositories](https://github.com/nimanabipourr?tab=repositories) — new projects will be featured here as they are published.
+My public repositories will showcase practical software projects as they are published, with an emphasis on usability and clear documentation.
+
+[Browse public repositories →](https://github.com/nimanabipourr?tab=repositories)
 
 ---
 
 <div align="center">
 
-**N N / O S**
-
-`DESIGNED TO LEARN · BUILT TO EVOLVE`
+*Build with purpose. Improve through practice.*
 
 </div>
