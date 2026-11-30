@@ -4,32 +4,32 @@
 
 # AI Engineer · Full-Stack Developer
 
-*Professional direction | Computer Engineering*
+**Artificial Intelligence / Software Engineering / Digital Experiences**
 
-**Intelligent systems. Thoughtful software. Meaningful solutions.**
+*Where intelligent systems meet thoughtful software.*
 
 </div>
 
 ## About me
 
-My professional vision is to bring artificial intelligence and full-stack development together to create intelligent, reliable, and user-centered software. With a focus on Python and computer engineering, I am interested in the intersection of intelligent systems, backend architecture, and modern frontend experiences.
+My interests lie at the intersection of artificial intelligence and full-stack development, connecting intelligent systems with intuitive digital experiences. I am drawn to Python, software architecture, and the engineering principles behind reliable, scalable applications.
 
-I value clean code, thoughtful design, maintainability, and technology that solves real-world problems.
+Clean code, thoughtful design, and meaningful technology are at the heart of my approach to software engineering.
 
 ## Engineering focus
 
-| Artificial Intelligence | Backend Development | Frontend Development |
+| Artificial Intelligence | Backend | Frontend |
 | :--- | :--- | :--- |
-| Machine learning & intelligent systems | Python, APIs & software architecture | Responsive interfaces & user experience |
+| Intelligent systems & machine learning | APIs & software architecture | Modern interfaces & user experience |
 
 ## Featured Projects
 
-[Explore my public repositories →](https://github.com/nimanabipourr?tab=repositories)
+[Explore repositories →](https://github.com/nimanabipourr?tab=repositories)
 
 ---
 
 <div align="center">
 
-**Engineering with purpose. Building for impact.**
+**Intelligence meets engineering.**
 
 </div>
