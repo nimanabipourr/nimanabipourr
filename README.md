@@ -10,6 +10,14 @@
 
 </div>
 
+<div align="center">
+
+<img src="./assets/neural-core.svg" width="100%" alt="Animated Matrix and AI neural core"/>
+
+![Profile views](https://komarev.com/ghpvc/?username=nimanabipourr&style=for-the-badge&color=7138e8&label=PROFILE+VIEWS)
+
+</div>
+
 ## `01 // WHOAMI`
 
 ```python
@@ -44,11 +52,12 @@ I'm exploring the intersection of software engineering and artificial intelligen
 
 ## `04 // PROJECT LAB`
 
-```text
-> Loading project directory...
-> New projects will appear here as they are published.
-> Status: building and learning
-```
+| 🟢 Python Lab | 🟣 AI Lab | 🔵 Backend Lab |
+|:---:|:---:|:---:|
+| Python experiments | AI learning projects | Backend practice |
+| Planned | Planned | Planned |
+
+`> Project directory awaiting new releases...`
 
 ## `05 // SYSTEM ACTIVITY`
 
@@ -57,6 +66,10 @@ I'm exploring the intersection of software engineering and artificial intelligen
 <img src="https://github-readme-stats.vercel.app/api?username=nimanabipourr&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ffb6&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub statistics"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=nimanabipourr&bg_color=0d1117&color=a78bfa&line=39ffb6&point=ffffff&hide_border=true" width="100%" alt="Contribution activity graph"/>
+
+### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/nimanabipourr/nimanabipourr/output/snake.svg" width="100%" alt="Contribution snake — available after the generation workflow succeeds"/>
 
 [![GitHub](https://img.shields.io/badge/VIEW_PROFILE-181717?style=for-the-badge&logo=github)](https://github.com/nimanabipourr)
 
