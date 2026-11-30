@@ -12,15 +12,11 @@
 
 ## About me
 
-My interests lie at the intersection of artificial intelligence and full-stack development, connecting intelligent systems with intuitive digital experiences. I am drawn to Python, software architecture, and the engineering principles behind reliable, scalable applications.
+My focus is on AI engineering and full-stack development, where intelligent systems, backend architecture, and modern frontend experiences converge.
 
-Clean code, thoughtful design, and meaningful technology are at the heart of my approach to software engineering.
+My approach to engineering combines analytical thinking, creativity, and technology to turn complex ideas into practical, innovative solutions. I value clean architecture, thoughtful design, and the pursuit of reliable, scalable, and meaningful digital experiences.
 
-## Engineering focus
-
-| Artificial Intelligence | Backend | Frontend |
-| :--- | :--- | :--- |
-| Intelligent systems & machine learning | APIs & software architecture | Modern interfaces & user experience |
+**Engineer Intelligence. Build the Future.**
 
 ## Featured Projects
 
