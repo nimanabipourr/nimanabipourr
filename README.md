@@ -24,6 +24,10 @@ My approach to engineering combines analytical thinking, creativity, and technol
 
 ---
 
+<a href="https://nimanabipourr.github.io/nimanabipourr/typing.html"><img src="./assets/typing-challenge.svg" width="100%" alt="Code Typing Challenge"/></a>
+
+---
+
 <div align="center">
 
 **Intelligence meets engineering.**
