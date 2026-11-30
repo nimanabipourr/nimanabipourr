@@ -2,36 +2,34 @@
 
 <img src="./assets/editorial-banner.svg" width="100%" alt="Software and Intelligence — Developer Portfolio"/>
 
-# Computer Engineering Student
+# AI Engineer · Full-Stack Developer
 
-**Aspiring AI Engineer & Full-Stack Developer**
+*Professional direction | Computer Engineering*
 
-[Explore repositories](https://github.com/nimanabipourr?tab=repositories)
+**Intelligent systems. Thoughtful software. Meaningful solutions.**
 
 </div>
 
-## About
+## About me
 
-I am a computer engineering student interested in building useful software with Python and artificial intelligence. My interests span intelligent systems, backend engineering, and full-stack development.
+My professional vision is to bring artificial intelligence and full-stack development together to create intelligent, reliable, and user-centered software. With a focus on Python and computer engineering, I am interested in the intersection of intelligent systems, backend architecture, and modern frontend experiences.
 
-I value readable code, thoughtful engineering, clear documentation, and software that solves meaningful problems.
+I value clean code, thoughtful design, maintainability, and technology that solves real-world problems.
 
-## Areas of interest
+## Engineering focus
 
-| Python | Artificial Intelligence | Software Engineering |
+| Artificial Intelligence | Backend Development | Frontend Development |
 | :--- | :--- | :--- |
-| Programming & automation | Machine learning & intelligent systems | Backend & full-stack development |
+| Machine learning & intelligent systems | Python, APIs & software architecture | Responsive interfaces & user experience |
 
-## Open source
+## Featured Projects
 
-My public repositories will showcase practical software projects as they are published, with an emphasis on usability and clear documentation.
-
-[Browse public repositories →](https://github.com/nimanabipourr?tab=repositories)
+[Explore my public repositories →](https://github.com/nimanabipourr?tab=repositories)
 
 ---
 
 <div align="center">
 
-*Build with purpose. Improve through practice.*
+**Engineering with purpose. Building for impact.**
 
 </div>
